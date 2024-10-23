@@ -10,4 +10,12 @@
 
 ![Coverage Status](https://coveralls.io/repos/github/Exios66/Ai-Deception-Framework/badge.svg)
 
+***
+
+## Additional Tools & Resources
+
+[Multi-Modal Python Analysis](https://github.com/Exios66/multi-modal-analysis)
+
+***
+
 ![GitHub contributors](https://img.shields.io/github/contributors/Exios66/Ai-Deception-Framework.svg)
