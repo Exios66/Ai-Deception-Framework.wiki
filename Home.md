@@ -6,7 +6,7 @@
 
 ![GitHub issues](https://img.shields.io/github/issues/Exios66/Ai-Deception-Framework.svg)
 
-![License](https://img.shields.io/github/license/Exios66/Ai-Deception-Framework.svg)
+![LICENSE](https://img.shields.io/github/license/Exios66/Ai-Deception-Framework.svg)
 
 ![Coverage Status](https://coveralls.io/repos/github/Exios66/Ai-Deception-Framework/badge.svg)
 
